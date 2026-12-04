@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newari Khaja Ghar | Chitwan</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #21150f;
+  color: #fff3df;
+  font-family: Georgia, serif;
+}
+
+header {
+  background: #170e09;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 2px solid #a52a20;
+}
+
+.logo {
+  color: #e9bd75;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.logo small {
+  display: block;
+  font-size: 11px;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { color: #e9bd75; }
+
+.hero {
+  min-height: 480px;
+  padding: 65px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  flex-wrap: wrap;
+  background: linear-gradient(90deg, #21150f, #21150fcc),
+  url("https://images.unsplash.com/photo-1544025162-d76694265947?w=1200")
+  center/cover;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 270px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 6vw, 65px);
+  color: #e9bd75;
+  margin: 18px 0;
+}
+
+.hero p {
+  line-height: 1.8;
+  color: #e4d1b9;
+}
+
+.hero img {
+  width: min(420px, 100%);
+  border-radius: 15px;
+  border: 3px solid #b98b50;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 24px;
+  background: #a52a20;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn:hover { background: #c43c2e; }
+
+section { padding: 75px 7%; }
+
+.heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.heading h2 {
+  font-size: 38px;
+  color: #e9bd75;
+  margin-bottom: 12px;
+}
+
+.heading p { color: #cbb9a5; }
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about img {
+  width: min(450px, 100%);
+  border-radius: 12px;
+}
+
+.about-text { flex: 1; min-width: 250px; }
+
+.about-text h2 {
+  color: #e9bd75;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.about-text p {
+  line-height: 1.9;
+  color: #d6c5b1;
+}
+
+.menu-section { background: #f2e4cd; color: #29170f; }
+
+.menu-section .heading p { color: #705b49; }
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 20px;
+}
+
+.food-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 5px 15px #0002;
+  transition: transform .2s;
+}
+
+.food-card:hover { transform: translateY(-5px); }
+
+.food-card img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+}
+
+.food-card h3 {
+  padding: 16px 8px;
+  font-size: 18px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.contact {
+  background: #170e09;
+  text-align: center;
+}
+
+.contact h2 {
+  color: #e9bd75;
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+.contact p {
+  line-height: 2;
+  color: #e1d1bd;
+}
+
+footer {
+  background: #0d0805;
+  text-align: center;
+  padding: 25px;
+  color: #bca58c;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  header { justify-content: center; }
+  nav { justify-content: center; }
+  .hero { text-align: center; justify-content: center; }
+  .hero img { margin: auto; }
+  section { padding: 55px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    नेवारी खाजा घर
+    <small>NEWARI KHAJA GHAR</small>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+  <div class="hero-text">
+    <p>स्वादिलो खाना, मिठो अनुभव...</p>
+    <h1>नेवारी खाजा घर</h1>
+    <h2>Authentic Newari Taste in Chitwan</h2>
+    <p>Bharatpur-3, Belchowk, Lanku Pul, Chitwan</p>
+    <p>नेवारी खाजाका साथ चिया नास्ताको पनि व्यवस्था छ।</p>
+    <a href="#menu" class="btn">Explore Our Menu</a>
+  </div>
+
+  <img
+    src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800"
+    alt="Delicious grilled food">
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about">
+    <img
+      src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800"
+      alt="Traditional food">
+
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        नेवारी खाजा घर मा हामीले परम्परागत नेवारी खानाको स्वाद
+        तपाईंहरू माझ ल्याउने प्रयास गरेका छौँ।
+      </p>
+      <p>
+        Visit us at Belchowk, Bharatpur-3, Chitwan
+        and enjoy a delicious khaja break.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="heading">
+    <h2>Our Menu</h2>
+    <p>Discover the taste of Newari food.</p>
+  </div>
+
+  <div class="menu-grid">
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500" alt="Momo">
+      <h3>म:म: (Momo)</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=500" alt="Chowmein">
+      <h3>चाउमिन (Chowmein)</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500" alt="Choila">
+      <h3>छोइला (Choila)</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=500" alt="Sekuwa">
+      <h3>सेकुवा (Sekuwa)</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=500" alt="Sukuti">
+      <h3>सुकुटी (Sukuti)</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500" alt="Newari Khaja Set">
+      <h3>नेवारी खाजा सेट</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500" alt="Buff Chilli">
+      <h3>बफ चिल्ली (Buff Chilli)</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1529059997568-3d847b1154f0?w=500" alt="Sadheko Bhatmas">
+      <h3>साधेको भटमास</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=500" alt="Keema Noodles">
+      <h3>किमा नुडल्स</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500" alt="Chicken Khaja Set">
+      <h3>चिकेन खाजा सेट</h3>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1544787219-7f47ab7651e4?w=500" alt="Tea">
+      <h3>चिया (Tea)</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="heading">
+    <h2>Our Gallery</h2>
+    <p>A glimpse of delicious food.</p>
+  </div>
+
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Momo">
+    <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=600" alt="Noodles">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600" alt="Grilled food">
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+
+  <p><strong>नेवारी खाजा घर</strong></p>
+  <p>Bharatpur-3, Belchowk, Lanku Pul, Chitwan, Nepal</p>
+
+  <p>मोबाइल नम्बर: Owner confirmation needed</p>
+
+  <a
+    href="https://www.google.com/maps/search/?api=1&query=Belchowk+Bharatpur+Chitwan+Nepal"
+    class="btn"
+    target="_blank">
+    Find Our Location
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Newari Khaja Ghar</p>
+  <p>Website designed by WebNest Studios</p>
+</footer>
+
+</body>
+</html>

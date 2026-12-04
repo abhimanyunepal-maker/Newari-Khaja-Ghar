@@ -4,7 +4,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Newari Khaja Ghar | Chitwan</title>
+
+<title>नेवारी खाजा घर | Newari Khaja Ghar</title>
+
+<meta name="description" content="Visit Newari Khaja Ghar at Bharatpur-3, Belchowk, Chitwan. Enjoy Newari khaja, momo, chowmein, choila and more.">
 
 <style>
 * {
@@ -16,19 +19,19 @@
 html { scroll-behavior: smooth; }
 
 body {
+  font-family: Georgia, serif;
   background: #21150f;
   color: #fff3df;
-  font-family: Georgia, serif;
 }
 
 header {
-  background: #170e09;
-  padding: 20px 7%;
+  background: #160d08;
+  padding: 18px 6%;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 15px;
+  gap: 18px;
   border-bottom: 2px solid #a52a20;
 }
 
@@ -40,8 +43,9 @@ header {
 
 .logo small {
   display: block;
-  font-size: 11px;
   color: white;
+  font-size: 11px;
+  margin-top: 4px;
 }
 
 nav {
@@ -51,24 +55,27 @@ nav {
 }
 
 nav a {
-  color: white;
   text-decoration: none;
+  color: white;
   font-size: 14px;
 }
 
-nav a:hover { color: #e9bd75; }
+nav a:hover {
+  color: #e9bd75;
+}
 
 .hero {
-  min-height: 480px;
+  min-height: 500px;
   padding: 65px 7%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 35px;
   flex-wrap: wrap;
-  background: linear-gradient(90deg, #21150f, #21150fcc),
-  url("https://images.unsplash.com/photo-1544025162-d76694265947?w=1200")
-  center/cover;
+  background:
+    linear-gradient(90deg, #21150f 5%, #21150fd9 55%, #21150f55),
+    url("https://images.unsplash.com/photo-1544025162-d76694265947?w=1400")
+    center/cover;
 }
 
 .hero-text {
@@ -76,19 +83,31 @@ nav a:hover { color: #e9bd75; }
   min-width: 270px;
 }
 
+.hero-text .tag {
+  color: #e9bd75;
+  font-size: 18px;
+}
+
 .hero h1 {
-  font-size: clamp(40px, 6vw, 65px);
+  font-size: clamp(40px, 6vw, 68px);
   color: #e9bd75;
   margin: 18px 0;
 }
 
+.hero h2 {
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
 .hero p {
-  line-height: 1.8;
+  line-height: 1.9;
   color: #e4d1b9;
 }
 
 .hero img {
   width: min(420px, 100%);
+  height: 330px;
+  object-fit: cover;
   border-radius: 15px;
   border: 3px solid #b98b50;
 }
@@ -96,20 +115,26 @@ nav a:hover { color: #e9bd75; }
 .btn {
   display: inline-block;
   margin-top: 25px;
-  padding: 13px 24px;
+  padding: 14px 25px;
   background: #a52a20;
   color: white;
   border-radius: 5px;
   text-decoration: none;
+  transition: .3s;
 }
 
-.btn:hover { background: #c43c2e; }
+.btn:hover {
+  background: #c43c2e;
+  transform: translateY(-3px);
+}
 
-section { padding: 75px 7%; }
+section {
+  padding: 75px 7%;
+}
 
 .heading {
   text-align: center;
-  margin-bottom: 40px;
+  margin-bottom: 42px;
 }
 
 .heading h2 {
@@ -118,7 +143,10 @@ section { padding: 75px 7%; }
   margin-bottom: 12px;
 }
 
-.heading p { color: #cbb9a5; }
+.heading p {
+  color: #cbb9a5;
+  line-height: 1.7;
+}
 
 .about {
   display: flex;
@@ -132,22 +160,35 @@ section { padding: 75px 7%; }
   border-radius: 12px;
 }
 
-.about-text { flex: 1; min-width: 250px; }
+.about-text {
+  flex: 1;
+  min-width: 250px;
+}
 
 .about-text h2 {
   color: #e9bd75;
-  font-size: 32px;
-  margin-bottom: 18px;
+  font-size: 35px;
+  margin-bottom: 20px;
 }
 
 .about-text p {
-  line-height: 1.9;
+  line-height: 2;
   color: #d6c5b1;
+  margin-bottom: 12px;
 }
 
-.menu-section { background: #f2e4cd; color: #29170f; }
+.menu-section {
+  background: #f2e4cd;
+  color: #29170f;
+}
 
-.menu-section .heading p { color: #705b49; }
+.menu-section .heading h2 {
+  color: #8e3024;
+}
+
+.menu-section .heading p {
+  color: #705b49;
+}
 
 .menu-grid {
   display: grid;
@@ -161,19 +202,21 @@ section { padding: 75px 7%; }
   overflow: hidden;
   text-align: center;
   box-shadow: 0 5px 15px #0002;
-  transition: transform .2s;
+  transition: transform .3s;
 }
 
-.food-card:hover { transform: translateY(-5px); }
+.food-card:hover {
+  transform: translateY(-6px);
+}
 
 .food-card img {
   width: 100%;
-  height: 155px;
+  height: 165px;
   object-fit: cover;
 }
 
 .food-card h3 {
-  padding: 16px 8px;
+  padding: 17px 10px;
   font-size: 18px;
 }
 
@@ -185,9 +228,14 @@ section { padding: 75px 7%; }
 
 .gallery-grid img {
   width: 100%;
-  height: 220px;
+  height: 230px;
   object-fit: cover;
   border-radius: 10px;
+  transition: .3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
 }
 
 .contact {
@@ -197,7 +245,7 @@ section { padding: 75px 7%; }
 
 .contact h2 {
   color: #e9bd75;
-  font-size: 35px;
+  font-size: 38px;
   margin-bottom: 25px;
 }
 
@@ -206,25 +254,83 @@ section { padding: 75px 7%; }
   color: #e1d1bd;
 }
 
+.phone-list {
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  align-items: center;
+}
+
+.phone-list a {
+  color: #e9bd75;
+  font-size: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.phone-list a:hover {
+  color: white;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.whatsapp {
+  background: #168c48;
+}
+
+.whatsapp:hover {
+  background: #20a858;
+}
+
 footer {
   background: #0d0805;
   text-align: center;
-  padding: 25px;
+  padding: 27px 15px;
   color: #bca58c;
   font-size: 13px;
+  line-height: 2;
 }
 
-@media(max-width:600px) {
-  header { justify-content: center; }
-  nav { justify-content: center; }
-  .hero { text-align: center; justify-content: center; }
-  .hero img { margin: auto; }
-  section { padding: 55px 6%; }
+@media(max-width:650px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero img {
+    height: 250px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+
+  .heading h2 {
+    font-size: 31px;
+  }
 }
 </style>
 </head>
 
 <body>
+
+<!-- HEADER -->
 
 <header>
   <div class="logo">
@@ -242,54 +348,88 @@ footer {
 </header>
 
 <!-- HOME -->
+
 <div class="hero" id="home">
+
   <div class="hero-text">
-    <p>स्वादिलो खाना, मिठो अनुभव...</p>
+
+    <p class="tag">स्वादिलो खाना, मिठो अनुभव...</p>
+
     <h1>नेवारी खाजा घर</h1>
+
     <h2>Authentic Newari Taste in Chitwan</h2>
-    <p>Bharatpur-3, Belchowk, Lanku Pul, Chitwan</p>
-    <p>नेवारी खाजाका साथ चिया नास्ताको पनि व्यवस्था छ।</p>
-    <a href="#menu" class="btn">Explore Our Menu</a>
+
+    <p>
+      📍 Bharatpur-3, Belchowk,
+      Lanku Pul, Chitwan
+    </p>
+
+    <p>
+      नेवारी खाजाका साथ चिया नास्ताको पनि व्यवस्था छ।
+    </p>
+
+    <a href="#menu" class="btn">
+      Explore Our Menu
+    </a>
+
   </div>
 
   <img
     src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800"
-    alt="Delicious grilled food">
+    alt="Delicious food platter">
+
 </div>
 
 <!-- ABOUT -->
+
 <section id="about">
+
   <div class="about">
+
     <img
       src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800"
       alt="Traditional food">
 
     <div class="about-text">
+
       <h2>About Us</h2>
+
       <p>
-        नेवारी खाजा घर मा हामीले परम्परागत नेवारी खानाको स्वाद
-        तपाईंहरू माझ ल्याउने प्रयास गरेका छौँ।
+        नेवारी खाजा घर मा हामीले परम्परागत
+        नेवारी खानाको स्वाद तपाईंहरू माझ
+        ल्याउने प्रयास गरेका छौँ।
       </p>
+
       <p>
-        Visit us at Belchowk, Bharatpur-3, Chitwan
-        and enjoy a delicious khaja break.
+        Visit us at Belchowk, Bharatpur-3,
+        Chitwan and enjoy a delicious khaja break.
       </p>
+
     </div>
+
   </div>
+
 </section>
 
 <!-- MENU -->
+
 <section class="menu-section" id="menu">
+
   <div class="heading">
+
     <h2>Our Menu</h2>
-    <p>Discover the taste of Newari food.</p>
+
+    <p>
+      Discover the taste of Newari food.
+    </p>
+
   </div>
 
   <div class="menu-grid">
 
     <div class="food-card">
       <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500" alt="Momo">
-      <h3>म:म: (Momo)</h3>
+      <h3>कोल म:म: (Khol Momo)</h3>
     </div>
 
     <div class="food-card">
@@ -329,7 +469,7 @@ footer {
 
     <div class="food-card">
       <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=500" alt="Keema Noodles">
-      <h3>किमा नुडल्स</h3>
+      <h3>किमा नुडल्स (Keema Noodles)</h3>
     </div>
 
     <div class="food-card">
@@ -343,42 +483,90 @@ footer {
     </div>
 
   </div>
+
 </section>
 
 <!-- GALLERY -->
+
 <section id="gallery">
+
   <div class="heading">
+
     <h2>Our Gallery</h2>
-    <p>A glimpse of delicious food.</p>
+
+    <p>
+      A glimpse of delicious food.
+    </p>
+
   </div>
 
   <div class="gallery-grid">
+
     <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Momo">
+
     <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=600" alt="Noodles">
+
     <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600" alt="Grilled food">
+
   </div>
+
 </section>
 
 <!-- CONTACT -->
+
 <section class="contact" id="contact">
+
   <h2>Contact Us</h2>
 
   <p><strong>नेवारी खाजा घर</strong></p>
-  <p>Bharatpur-3, Belchowk, Lanku Pul, Chitwan, Nepal</p>
 
-  <p>मोबाइल नम्बर: Owner confirmation needed</p>
+  <p>
+    Bharatpur-3, Belchowk,
+    Lanku Pul, Chitwan, Nepal
+  </p>
 
-  <a
-    href="https://www.google.com/maps/search/?api=1&query=Belchowk+Bharatpur+Chitwan+Nepal"
-    class="btn"
-    target="_blank">
-    Find Our Location
-  </a>
+  <div class="phone-list">
+
+    <a href="tel:9811894739">
+      📞 9811894739
+    </a>
+
+    <a href="tel:9865354425">
+      📞 9865354425
+    </a>
+
+  </div>
+
+  <div class="contact-buttons">
+
+    <a
+      href="https://wa.me/9779811894739"
+      class="btn whatsapp"
+      target="_blank">
+      Chat on WhatsApp
+    </a>
+
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=Belchowk+Bharatpur+Chitwan+Nepal"
+      class="btn"
+      target="_blank">
+      Find Our Location
+    </a>
+
+  </div>
+
 </section>
 
+<!-- FOOTER -->
+
 <footer>
+
   <p>© 2026 Newari Khaja Ghar</p>
+
   <p>Website designed by WebNest Studios</p>
+
+  <p>Good Food • Good Mood</p>
+
 </footer>
 
 </body>
